@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Allo App — Olumide Grey</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="wrap">
+  <nav class="case-nav">
+    <a href="index.html" class="back-link">
+      <img src="Images/flip-backward.svg" alt="">
+      Back
+    </a>
+    <button class="theme-toggle" aria-label="Toggle theme">
+        <img src="Images/Day.svg" alt="light" class="icon-sun">
+        <img src="Images/Moon.svg" alt="dark" class="icon-moon">
+        <span class="theme-toggle-label" style="display: inline-block !important;">Light</span>
+      </button>
+  </nav>
+
+  <div class="case-header">
+    <h1>Allo App</h1>
+    <p>AI onboarding, appointments, employee operations, client management, goals, social media, and core mobile UX.</p>
+  </div>
+
+  <div class="case-image">
+    <img src="Images/Allo.webp" alt="Allo onboarding screens">
+  </div>
+
+  <hr class="divider">
+
+  <div class="case-section">
+    <h2>The Challenge</h2>
+    <p>Allo wasn't just another business management app. The challenge was designing a product that could understand how a service business operates and use that context to reduce day-to-day decision making.</p>
+    <p>Instead of treating features like appointments, invoices, and clients as separate modules, I approached the product as a connected operating system where every action informs the next.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="case-section">
+    <h2>Onboarding</h2>
+    <p>The first challenge was onboarding. Rather than forcing users through a long setup form, I designed a conversational onboarding that lets Allo gradually learn about the business.</p>
+    <p>One edge case stood out: some businesses already have brochures, service lists, or pitch decks.</p>
+    <p>Instead of making document upload a separate setup screen, I introduced it as an optional bottom sheet during the conversation. This kept the chat context intact while giving users a shortcut to teach the AI faster. I also worked through implementation tradeoffs with the development team to preserve both the UX and technical simplicity.</p>
+  </div>
+
+  <div class="case-image">
+    <img src="Images/Convo Onboarding.webp" alt="Allo conversational onboarding flow">
+  </div>
+
+  <hr class="divider">
+
+  <div class="case-section">
+    <h2>Home</h2>
+    <p>The homepage is built as a modular dashboard instead of one fixed layout, so operationally urgent info (today's jobs, updates &amp; anything blocking payment) can surface first.</p>
+  </div>
+
+  <div class="case-image">
+    <img src="Images/AI home.webp" alt="Allo home dashboard">
+  </div>
+
+  <hr class="divider">
+
+  <div class="case-section">
+    <h2>AI Chat</h2>
+    <p>I challenged the idea of making Allo a traditional chatbot. Conversations needed to lead somewhere.</p>
+    <p>Instead of generic responses, I designed the AI to surface actionable next steps, following up on unpaid invoices, reminding owners about quotes going cold, or preparing invoices after completed jobs.</p>
+    <p>The biggest consideration was balancing conversation with quick actions, ensuring users could act immediately without leaving the chat.</p>
+  </div>
+
+  <div class="case-image">
+    <img src="Images/AI chat 1.webp" alt="Allo AI chat interface">
+  </div>
+
+  <div class="case-image">
+    <img src="Images/AI chats 2.png" alt="Allo AI chat, more examples">
+  </div>
+
+  <hr class="divider">
+
+  <div class="case-section">
+    <h2>Appointments</h2>
+    <p>The appointments feature became much larger than scheduling.</p>
+    <p>I mapped the complete journey across three roles:</p>
+    <ol>
+      <li>Owner</li>
+      <li>Employee</li>
+      <li>Client</li>
+    </ol>
+    <p>One important challenge was ensuring the owner never had to chase employees for updates.</p>
+    <p>That led to designing a live job lifecycle, from Assigned to Accepted, En Route, On Site, and Completed with AI narrating progress instead of relying on manual reporting.</p>
+    <p>I also designed around edge cases like double-booking prevention, recurring appointments, pending approvals, and employee reassignment.</p>
+  </div>
+
+  <div class="case-image">
+    <img src="Images/Appointments.png" alt="Allo appointments screens">
+  </div>
+
+  <hr class="divider">
+
+  <div class="case-section">
+    <h2>Noteworthy</h2>
+    <p>This case study captures only a fraction of Allo's design journey. The full product spans dozens of interconnected mobile flows, operational systems, and edge-case explorations that evolved through ongoing collaboration with developers and product discussions. I've curated the moments that best reflect my product thinking and decision-making process rather than documenting every screen designed.</p>
+  </div>
+
+  <div class="case-image">
+    <img src="Images/Noteworthy.webp" alt="Overview board of Allo's full design scope">
+  </div>
+
+  <hr class="divider">
+
+  <div class="case-section">
+    <h2>What I Learned</h2>
+    <p>Designing Allo reinforced that the quality of an AI product depends on the quality of the context it receives.</p>
+    <p>The most important work wasn't designing beautiful screens, it was designing how information moves through the product.</p>
+    <p>Every service, appointment, client interaction, and employee update became part of a connected system that helps business owners spend less time managing operations and more time running their business.</p>
+  </div>
+
+  <hr class="divider">
+
+  <div class="case-next">Next</div>
+  <a href="recover.html" class="case-next-card">
+    <div class="case-next-thumb">
+      <img src="Images/Recover.png" alt="Recover">
+    </div>
+    <div class="case-next-info">
+      <h3>Recover</h3>
+      <p>Designed the end-to-end mobile experience for Recover. (Social accountability app)</p>
+    </div>
+  </a>
+
+  <footer>© 2026 Olumide Grey</footer>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

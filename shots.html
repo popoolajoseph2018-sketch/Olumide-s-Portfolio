@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shots — Olumide Grey</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="wrap">
+  <nav class="nav">
+    <a href="index.html" class="logo-avatar">
+      <img src="Images/Olumide.png" alt="Olumide Grey">
+    </a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <img src="Images/Open menu.svg" class="icon-burger">
+      <img src="Images/Close menu.svg" class="icon-close">
+    </button>
+    <div class="nav-menu">
+      <div class="nav-pill">
+        <a href="index.html">Works</a>
+        <span class="dot"></span>
+        <a href="about.html">About me</a>
+        <span class="dot"></span>
+        <a href="shots.html" class="active">Shots</a>
+      </div>
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <img src="Images/Day.svg" alt="light" class="icon-sun">
+        <img src="Images/Moon.svg" alt="dark" class="icon-moon">
+        <span class="theme-toggle-label" style="display: inline-block !important;">Light</span>
+      </button>
+    </div>
+  </nav>
+
+<!-- Changed to 'shots-outer' to allow the 916px grid specifically -->
+<div class="shots-outer">
+  <div class="shots-grid">
+    <div class="shot"><img src="Images/Wall fashion.webp" alt="The Wall of Fashion — landing page"></div>
+    <div class="shot"><img src="Images/Nomad.png" alt="Breathewell onboarding — dark phone screens"></div>
+ 
+    <div class="shot"><img src="Images/Maintanance guide.webp" alt="Breathewell maintenance guide cards"></div>
+    <div class="shot"><img src="Images/Dashboard.png" alt="Financoft dashboard"></div>
+ 
+    <div class="shot"><img src="Images/Braethwell app.webp" alt="Nomad — blockchain landing page"></div>
+    <div class="shot"><img src="Images/Trykey.png" alt="TRYKEY — DeFi landing page"></div>
+ 
+    <div class="shot"><img src="Images/Bankapp 1.png" alt="Banking app onboarding screens"></div>
+    <div class="shot"><img src="Images/Bankapp 2.png" alt="Banking app signup flow"></div>
+ 
+    <div class="shot"><img src="Images/Bankapp 3.png" alt="Fintech app balance and cards screens"></div>
+    <div class="shot"><img src="Images/Bankapp 4.png" alt="Identity verification flow"></div>
+ 
+    <div class="shot"><img src="Images/bluey.webp" alt="Neon — payments landing page"></div>
+    <div class="shot"><img src="Images/Neon web.png" alt="Manage your money landing page"></div>
+
+    <div class="shot"><img src="Images/Syncly AI Home.png" alt="Syncly AI Home"></div>
+    <div class="shot"><img src="Images/Syncly AI Dock.png" alt="Syncly AI Dock"></div>
+
+    <div class="shot"><img src="Images/Syncly AI New Meeting.webp" alt="Syncly AI New Meeting"></div>
+    <div class="shot"><img src="Images/Syncly AI Transcript.webp" alt="Syncly AI Transcript"></div>
+
+    <div class="shot"><img src="Images/Syncly Web 1.webp" alt="Syncly Web 1"></div>
+    <div class="shot"><img src="Images/Syncly Web 2.webp" alt="Syncly AI Dock"></div>
+
+    <div class="shot"><img src="Images/Syncly Web 3.webp" alt="Syncly Web 3"></div>
+    <div class="shot"><img src="Images/Folda 1.png" alt="Folda 1"></div>
+
+    <div class="shot"><img src="Images/Outline 1.webp" alt="Outline 1"></div>
+    <div class="shot"><img src="Images/Outline 2.webp" alt="Outline 2"></div>
+  </div>
+</div>
+ 
+<div class="wrap">
+  <footer>© 2026 Olumide Grey</footer>
+</div>
+
+<!-- ========================================== -->
+<!-- LIGHTBOX HTML (Added here for JS to target) -->
+<!-- ========================================== -->
+<div class="lightbox-overlay">
+  <div class="lightbox-frame">
+    <img src="" alt="Expanded view" class="lightbox-img">
+    <button class="lightbox-close" aria-label="Close lightbox">
+      <!-- Close Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+  <div class="lightbox-nav">
+    <button class="lightbox-arrow prev" aria-label="Previous image">
+      <!-- Left Arrow Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+    <div class="lightbox-counter">1 / 12</div>
+    <button class="lightbox-arrow next" aria-label="Next image">
+      <!-- Right Arrow Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
